@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ibaanalyzer": {
+      "command": "node",
+      "args": ["C:\\Users\\Admin\\Desktop\\MCP-Server-ibaAnalyzer\\src\\index.js"],
+      "env": {}
+    }
+  }
+}

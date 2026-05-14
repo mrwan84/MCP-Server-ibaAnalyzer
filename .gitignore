@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+
+# Lockfiles (uncomment one to commit)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# MCP local config (may contain absolute machine paths)
+.mcp.json
+
+# Build / coverage output
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Test artifacts
+test/tmp/
+test/output/
+*.log
+
+# Local ibaAnalyzer test artifacts
+*.dat
+*.hdq
+*.pdo
+*.sql
+*_report.pdf
+*_report.htm
+*_report.html
+*_report.rtf
+*_extract.csv
+*_extract.tdms
+*_extract.parquet
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+
+# Node-specific
+.node_repl_history
+.pnp.*

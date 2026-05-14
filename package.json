@@ -1,0 +1,27 @@
+{
+  "name": "ibaanalyzer-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that exposes ibaAnalyzer.exe command-line automation as tools.",
+  "type": "module",
+  "bin": {
+    "ibaanalyzer-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.8"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "ibaAnalyzer",
+    "iba",
+    "model-context-protocol"
+  ]
+}
